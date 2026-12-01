@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>MYST - Criar conta</title>
+    <link rel="stylesheet" href="../styles/cadastro.css">
+</head>
+
+<body>
+
+    <div class="cadastro">
+
+        <img src="../imagens/logo.png" class="logo">
+
+        <div class="formulario">
+
+            <div class="abas">
+                <a href="../pages/login.html">Entrar</a>
+                <a class="ativo" href="../pages/cadastro.html">Criar conta</a>
+            </div>
+
+            <form>
+
+                <input type="text" placeholder="Nome de usuário" required>
+
+                <input type="email" placeholder="E-mail" required>
+
+                <input type="password" placeholder="Senha" required>
+
+                <input type="password" placeholder="Confirmar senha" required>
+
+                <h3>Escolha seu plano</h3>
+
+                <select required>
+                    <option value="">Selecione um plano</option>
+                    <option>Golden - R$ 40.000</option>
+                    <option>Silver - R$ 10.00</option>
+                </select>
+
+                <h3>Forma de pagamento</h3>
+
+                <select required>
+                    <option value="">Selecione a forma de pagamento</option>
+                    <option>Pix</option>
+                    <option>Cartão de crédito</option>
+                    <option>Boleto bancário</option>
+                </select>
+
+                <button type="submit">Criar conta</button>
+
+                <div class="divisao">
+                    <span>ou</span>
+                </div>
+
+                <button type="button" class="google">
+                    Continuar com o Google
+                </button>
+
+                <p>Já tem uma conta? <a href="../pages/login.html">Entrar</a></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

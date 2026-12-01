@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f8e9c9;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.cadastro {
+    width: 380px;
+    text-align: center;
+}
+
+.logo {
+    width: 190px;
+    margin-bottom: 35px;
+}
+
+.formulario {
+    border: 1px solid #d1b99b;
+    width: 100%;
+}
+
+.abas {
+    display: flex;
+}
+
+.abas a {
+    width: 50%;
+    padding: 12px;
+    text-decoration: none;
+    color: #71302f;
+    border: 1px solid #71302f;
+    font-size: 13px;
+}
+
+.abas .ativo {
+    background-color: #71302f;
+    color: white;
+}
+
+form {
+    padding: 20px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #9b795c;
+    border-radius: 4px;
+    background-color: #fff5df;
+    color: #542322;
+    outline: none;
+}
+
+h3 {
+    text-align: left;
+    color: #71302f;
+    font-size: 14px;
+    margin: 15px 0 10px;
+}
+
+button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 12px;
+    background-color: #71302f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.google {
+    background-color: transparent;
+    color: #71302f;
+    border: 1px solid #9b795c;
+}
+
+.divisao {
+    margin: 20px 0 5px;
+    border-bottom: 1px dotted #9b795c;
+    text-align: center;
+    height: 10px;
+}
+
+.divisao span {
+    background-color: #f8e9c9;
+    padding: 0 10px;
+    color: #71302f;
+    font-size: 11px;
+}
+
+form p {
+    margin-top: 15px;
+    font-size: 11px;
+    color: #71302f;
+}
+
+form p a {
+    color: #71302f;
+    font-weight: bold;
+}
