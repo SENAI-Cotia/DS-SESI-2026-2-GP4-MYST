@@ -1,0 +1,382 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #222020;
+    min-height: 100vh;
+}
+
+
+
+.topo {
+    height: 75px;
+    background-color: #f8e9c9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.logo {
+    width: 85px;
+    position: absolute;
+    left: 15px;
+}
+
+.topo h1 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: normal;
+    color: #542322;
+}
+
+.topo input {
+    position: absolute;
+    right: 20px;
+    padding: 8px;
+    border: 1px solid #71302f;
+    border-radius: 4px;
+    background-color: #fff5df;
+}
+
+
+
+.estrutura {
+    display: flex;
+    min-height: calc(100vh - 75px);
+}
+
+.menu {
+    width: 135px;
+    background-color: #71302f;
+    display: flex;
+    flex-direction: column;
+    padding-top: 10px;
+    flex-shrink: 0;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 8px;
+    font-size: 13px;
+}
+
+.menu a:hover,
+.menu .selecionado {
+    font-weight: bold;
+}
+
+
+
+.conteudo {
+    background-color: #b13e4b;
+    flex: 1;
+    padding: 18px 25px;
+}
+
+
+
+.filtros {
+    background-color: #f8e9c9;
+    padding: 10px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.filtros a {
+    background-color: #fff5df;
+    border: 1px solid #71302f;
+    color: #542322;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 5px;
+    padding: 8px;
+    flex: 1;
+    font-size: 12px;
+}
+
+
+
+.area {
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr;
+    gap: 12px;
+    height: 440px;
+}
+
+.mapa {
+    background-color: #eee5d8;
+    border: 5px solid #f8e9c9;
+    border-radius: 6px;
+    position: relative;
+    overflow: hidden;
+}
+
+
+
+.mapa-conteudo {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.3s;
+}
+
+.mapa-fundo {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+
+    background-color: #eee5d8;
+
+    background-image:
+        linear-gradient(30deg, transparent 45%, #d6cbbb 46%, #d6cbbb 49%, transparent 50%),
+        linear-gradient(120deg, transparent 45%, #d6cbbb 46%, #d6cbbb 49%, transparent 50%),
+        linear-gradient(90deg, transparent 48%, #faf7ef 49%, #faf7ef 51%, transparent 52%),
+        linear-gradient(0deg, transparent 48%, #faf7ef 49%, #faf7ef 51%, transparent 52%);
+
+    background-size: 130px 120px;
+}
+
+
+
+.parque {
+    position: absolute;
+    background-color: #cbd8bd;
+    border-radius: 15px;
+}
+
+.parque1 {
+    width: 25%;
+    height: 25%;
+    top: 8%;
+    left: 8%;
+}
+
+.parque2 {
+    width: 30%;
+    height: 25%;
+    top: 12%;
+    right: 5%;
+}
+
+.parque3 {
+    width: 25%;
+    height: 20%;
+    bottom: 10%;
+    left: 30%;
+}
+
+
+
+.agua {
+    position: absolute;
+    width: 35%;
+    height: 45%;
+    background-color: #b9cfe0;
+    right: -10%;
+    bottom: -10%;
+    transform: rotate(-30deg);
+    border-radius: 50%;
+}
+
+
+
+.aproximado .mapa-conteudo {
+    transform: scale(1.4);
+}
+
+
+.artista {
+    position: absolute;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid #71302f;
+    z-index: 2;
+}
+
+.artista img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.artista1 {
+    top: 15%;
+    left: 20%;
+}
+
+.artista2 {
+    top: 20%;
+    left: 68%;
+}
+
+.artista3 {
+    top: 60%;
+    left: 17%;
+}
+
+.artista4 {
+    top: 65%;
+    left: 65%;
+}
+
+
+.pin {
+    position: absolute;
+    color: white;
+    background-color: #87343a;
+    width: 22px;
+    height: 27px;
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+}
+
+.pin1 {
+    top: 12%;
+    left: 48%;
+}
+
+.pin2 {
+    top: 40%;
+    left: 12%;
+}
+
+.pin3 {
+    top: 48%;
+    left: 48%;
+}
+
+.pin4 {
+    top: 55%;
+    left: 78%;
+}
+
+.pin5 {
+    top: 82%;
+    left: 28%;
+}
+
+.pin6 {
+    top: 82%;
+    left: 65%;
+}
+
+
+
+.zoom {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    display: flex;
+    flex-direction: column;
+    z-index: 5;
+}
+
+.zoom a {
+    background-color: #fff5df;
+    border: 1px solid #9b8172;
+    width: 30px;
+    height: 30px;
+    text-decoration: none;
+    color: #542322;
+    font-size: 22px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.cidade {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background-color: #71302f;
+    color: white;
+    padding: 8px;
+    border-radius: 5px;
+    font-size: 11px;
+}
+
+
+
+.eventos {
+    background-color: #f8e9c9;
+    border-radius: 6px;
+    padding: 12px;
+}
+
+.eventos h2 {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.evento {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.evento img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.evento h3 {
+    font-size: 12px;
+    color: #71302f;
+}
+
+.evento p {
+    font-size: 10px;
+    margin-top: 4px;
+    color: #654b42;
+}
+
+
+
+@media (max-width: 750px) {
+
+    .topo h1 {
+        font-size: 15px;
+    }
+
+    .menu {
+        width: 100px;
+    }
+
+    .menu a {
+        font-size: 11px;
+    }
+
+    .area {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+
+    .mapa {
+        height: 400px;
+    }
+
+    .eventos {
+        min-height: 180px;
+    }
+
+    .filtros {
+        flex-wrap: wrap;
+    }
+}

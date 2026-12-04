@@ -1,0 +1,282 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #f9e9ca;
+    font-family: Arial, sans-serif;
+    width: 100%;
+    min-height: 100vh;
+}
+.pagina {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f9e9ca;
+}
+header {
+    width: 100%;
+    height: 70px;
+    background-color: #f9e9ca;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.logo {
+    width: 75px;
+    height: auto;
+    position: absolute;
+    left: 2px;
+}
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: normal;
+    letter-spacing: 2px;
+}
+.menu {
+    width: 116px;
+    height: calc(100vh - 70px);
+    background-color: #71302f;
+    position: absolute;
+    left: 0;
+    top: 70px;
+    display: flex;
+    flex-direction: column;
+    padding-top: 15px;
+}
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 4px;
+    font-size: 16px;
+}
+.menu a:hover {
+    background-color: #8e4144;
+}
+.menu .ativo {
+    font-weight: bold;
+}
+main {
+    width: calc(100% - 116px);
+    height: calc(100vh - 70px);
+    min-height: 480px;
+    margin-left: 116px;
+    background-color: #ae3e4c;
+    padding: 9px 10px 12px;
+}
+.mensagens {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    gap: 15px;
+    padding: 0 10px;
+}
+.conversas {
+    width: 230px;
+    min-width: 230px;
+    height: 100%;
+    background-color: #f9e9ca;
+    border-radius: 10px;
+    border: 1px solid #71302f;
+    overflow: hidden;
+}
+.conversas h2 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: normal;
+    color: #71302f;
+    padding: 12px 10px 5px;
+}
+.conversas input {
+    width: calc(100% - 15px);
+    height: 25px;
+    margin: 0 7px 10px;
+    border: 1px solid #b98c76;
+    border-radius: 15px;
+    background-color: transparent;
+    padding: 5px;
+    font-size: 10px;
+    outline: none;
+}
+.contato {
+    width: 100%;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    padding: 5px 8px;
+    border-bottom: 1px solid #c5a38b;
+    gap: 9px;
+    cursor: pointer;
+}
+.contato:hover,
+.contato.selecionado {
+    background-color: #f1d9b7;
+}
+.contato img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.informacoes-contato {
+    flex: 1;
+    min-width: 0;
+}
+.informacoes-contato h3 {
+    font-size: 12px;
+    font-weight: normal;
+    color: #30201b;
+    margin-bottom: 4px;
+}
+.informacoes-contato p {
+    font-size: 10px;
+    color: #513c32;
+}
+.contato small {
+    font-size: 8px;
+    color: #927c6d;
+}
+.chat {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    background-color: #f9e9ca;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+.topo-chat {
+    height: 60px;
+    min-height: 60px;
+    border-bottom: 1px solid #d5b99c;
+    display: flex;
+    align-items: center;
+    padding: 8px 15px;
+    gap: 12px;
+}
+.topo-chat img {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.topo-chat h3 {
+    font-size: 12px;
+    color: #30201b;
+    margin-bottom: 4px;
+}
+.topo-chat p {
+    font-size: 9px;
+    color: #513c32;
+}
+.online {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    background-color: #389c45;
+    border-radius: 50%;
+}
+.area-chat {
+    flex: 1;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 15px;
+    overflow-y: auto;
+}
+.mensagem {
+    max-width: 65%;
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 11px;
+    color: #fff;
+}
+.recebida {
+    background-color: #71302f;
+    align-self: flex-start;
+    border-bottom-left-radius: 3px;
+}
+.enviada {
+    background-color: #ae3e4c;
+    align-self: flex-end;
+    border-bottom-right-radius: 3px;
+}
+.enviar-mensagem {
+    height: 48px;
+    min-height: 48px;
+    padding: 8px 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-top: 1px solid #d5b99c;
+}
+.enviar-mensagem input {
+    flex: 1;
+    height: 28px;
+    border: 1px solid #b98c76;
+    border-radius: 20px;
+    background-color: transparent;
+    padding: 5px 10px;
+    font-size: 9px;
+    outline: none;
+}
+.enviar-mensagem button {
+    border: none;
+    background: transparent;
+    color: #71302f;
+    font-size: 19px;
+    cursor: pointer;
+}
+@media (max-width: 700px) {
+
+    header h1 {
+        font-size: 18px;
+    }
+
+    .menu {
+        width: 90px;
+    }
+
+    .menu a {
+        font-size: 12px;
+    }
+
+    main {
+        width: calc(100% - 90px);
+        margin-left: 90px;
+        padding: 8px 5px;
+    }
+
+    .mensagens {
+        padding: 0;
+        gap: 8px;
+    }
+
+    .conversas {
+        width: 140px;
+        min-width: 140px;
+    }
+
+    .contato {
+        gap: 4px;
+        padding: 4px;
+    }
+
+    .contato img {
+        width: 28px;
+        height: 28px;
+    }
+
+    .informacoes-contato h3 {
+        font-size: 9px;
+    }
+
+    .mensagem {
+        max-width: 85%;
+    }
+}

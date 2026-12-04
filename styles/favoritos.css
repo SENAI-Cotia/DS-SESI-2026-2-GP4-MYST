@@ -1,0 +1,316 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #B23A48;
+    font-family: "Playfair Display", serif;
+    margin: 0;
+}
+
+
+.topo {
+    background-color: #FBE7C6;
+    color: #6E2C2C;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    height: 100px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    z-index: 10;
+}
+
+.topo img {
+    width: 130px;
+}
+
+.topo h1 {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    font-size: 40px;
+    font-weight: normal;
+}
+
+
+.menu {
+    background-color: #6E2C2C;
+    padding: 20px 5px;
+    display: flex;
+    flex-direction: column;
+    width: 240px;
+    gap: 15px;
+    position: fixed;
+    top: 100px;
+    left: 0;
+    bottom: 0;
+    box-sizing: border-box;
+    z-index: 9;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 5px;
+    padding: 5px;
+    font-size: 30px;
+}
+
+.menu a:hover {
+    color: #FBE7C6;
+}
+
+.menu .ativo {
+    font-weight: bold;
+}
+
+.titulo-secao {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 5px;
+    font-size: 25px;
+}
+
+
+.conteudo {
+    margin-left: 240px;
+    padding: 115px 25px 35px;
+    color: #FBE7C6;
+}
+
+
+.rodape {
+    background-color: #FBE7C6;
+    color: #6E2C2C;
+    margin-left: 240px;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.celebridades {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.lista-celebridades {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    padding: 0 10px;
+}
+
+.celebridade {
+    width: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+    margin: 40px;
+}
+
+.celebridade img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.celebridade h3 {
+    width: 130px;
+    font-size: 30px;
+    font-weight: normal;
+    margin: 3px 0;
+    text-align: center;
+    white-space: nowrap;
+}
+.celebridade a {
+    display: block;
+    color: #FBE7C6;
+    border: 1px solid #FBE7C6;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 5px;
+    text-align: center;
+}
+
+.mais-celebridades {
+    border-left: 1px solid #FBE7C6;
+    margin-left: 15px;
+    padding: 10px 45px;
+    text-align: center;
+    color: #FBE7C6;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+}
+
+.mais-celebridades span {
+    display: block;
+    font-size: 45px;
+    line-height: 1;
+    margin-bottom: 5px;
+}
+
+
+.divisoria {
+    border: none;
+    border-top: 1px solid #FBE7C6;
+    margin: 15px 0;
+}
+
+
+.eventos {
+    display: flex;
+    flex-direction: column;
+}
+
+.cards-eventos {
+    display: flex;
+    align-items: flex-start;
+    gap: 110px;
+    padding: 0 10px;
+}
+
+.card-evento {
+    width: 200px;
+    flex-shrink: 0;
+    color: #FBE7C6;
+}
+
+.card-evento img {
+    height: 150px;
+    width: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin: 0;
+}
+
+.card-evento h3 {
+    font-size: 25px;
+    font-weight: normal ;
+    margin: 5px 0;
+    white-space: nowrap;
+}
+
+.card-evento small {
+    display: block;
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    margin-top: 3px;
+    white-space: nowrap;
+}
+
+.ver-todos {
+    background-color: #FBE7C6;
+    color: #6E2C2C;
+    text-decoration: none;
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0 0 auto;
+    width: 150px;
+    height: 90px;
+
+}
+
+.ver-todos span {
+    font-size: 25px;
+}
+
+
+.publicacoes {
+    display: flex;
+    flex-direction: column;
+}
+
+.cards-publicacoes {
+    display: flex;
+    gap: 20px;
+    padding: 0 10px;
+}
+
+.card-publicacao {
+    width: 300px;
+    height: 150px;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.card-publicacao img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card-publicacao span {
+    position: absolute;
+    top: 5px;
+    right: 8px;
+    color: white;
+    font-size: 20px;
+}
+
+
+.rodape {
+    background-color: #FBE7C6;
+    color: #6E2C2C;
+    margin-left: 240px;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.rodape h2 {
+    font-size: 25px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.rodape hr {
+    flex: 1;
+    border: none;
+    border-top: 1px solid #B23A48;
+}
+
+.rodape p {
+    font-size: 12px;
+    font-style: italic;
+    margin: 0;
+}
+
+
+@media (max-width: 900px) {
+    .lista-celebridades,
+    .cards-eventos,
+    .cards-publicacoes {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .mais-celebridades {
+        padding: 10px 20px;
+    }
+
+    .conteudo {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
