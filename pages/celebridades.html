@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MYST - Ariana Grande</title>
+
+    <link rel="stylesheet" href="../styles/celebridades.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <img src="../imagens/logo-myst.png" alt="Logo MYST">
+    </header>
+
+    <aside class="menu">
+        <nav>
+            <a href="#">Início</a>
+            <a href="#">Perfil</a>
+            <a href="#">Mensagens</a>
+            <a href="feed.html">Explorar</a>
+            <a href="#">Notificações</a>
+            <a href="#">Configurações</a>
+            <a href="#">Ranking</a>
+        </nav>
+    </aside>
+
+    <main>
+
+        <section class="foto-capa"></section>
+
+        <section class="perfil">
+
+            <img
+                class="foto-perfil"
+                src="../imagens/ariana-perfil.jpg"
+                alt="Foto de perfil da Ariana Grande"
+                onclick="abrirFoto(this.src)"
+            >
+
+            <div class="informacoes">
+
+                <div class="nome-verificado">
+                    <h1>Ariana Grande</h1>
+                    <span class="verificado">✓</span>
+                </div>
+
+                <p class="usuario">@arianagrande</p>
+
+                <p class="biografia">
+                    Thank u, next<br>
+                    musician, dreamer, and forever grateful
+                </p>
+
+                <p class="area">
+                    💼 Área de atuação: Música
+                </p>
+
+            </div>
+
+            <button class="seguir" onclick="seguirCelebridade()">
+                ♙ Seguir
+            </button>
+
+        </section>
+
+        <section class="secao-publicacoes">
+
+            <h2>▦ Publicações</h2>
+
+            <div class="linha"></div>
+
+            <div class="galeria">
+
+
+                <article class="post">
+
+                    <img
+                        src="../imagens/ariana1.jpg"
+                        alt="Publicação da Ariana Grande"
+                        onclick="abrirFoto(this.src)"
+                    >
+
+                    <span>♡ 435 mil</span>
+
+                </article>
+
+
+                <article class="post">
+
+                    <img
+                        src="../imagens/ariana2.jpg"
+                        alt="Publicação da Ariana Grande"
+                        onclick="abrirFoto(this.src)"
+                    >
+
+                    <span>♡ 1 mi</span>
+
+                </article>
+
+
+                <article class="post">
+
+                    <img
+                        src="../imagens/ariana3.jpg"
+                        alt="Publicação da Ariana Grande"
+                        onclick="abrirFoto(this.src)"
+                    >
+
+                    <span>♡ 800 mil</span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <section class="eventos">
+
+            <h2>♧ Próximos Eventos</h2>
+
+            <div class="detalhes-evento">
+
+                <div class="data">
+                    <span>24</span>
+                    <span>Jan</span>
+                </div>
+
+                <div class="informacoes-evento">
+
+                    <h3>The Eternal Sunshine Tour</h3>
+
+                    <p>📍 São Paulo, SP</p>
+
+                    <p>◷ 20:00</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <div class="visualizador" id="visualizador" onclick="fecharFoto()">
+
+        <span class="fechar">&times;</span>
+
+        <img
+            id="fotoAmpliada"
+            src=""
+            alt="Foto ampliada da Ariana Grande"
+            onclick="event.stopPropagation()"
+        >
+
+    </div>
+
+    <script>
+
+        function abrirFoto(caminho) {
+
+            document.getElementById("visualizador").style.display = "flex"
+
+            document.getElementById("fotoAmpliada").src = caminho
+
+        }
+
+        function fecharFoto() {
+
+            document.getElementById("visualizador").style.display = "none"
+
+        }
+
+        function seguirCelebridade() {
+
+            const botao = document.querySelector(".seguir")
+
+            if (botao.innerText.includes("Seguir")) {
+
+                botao.innerText = "✓ Seguindo"
+
+            } else {
+
+                botao.innerText = "♙ Seguir"
+
+            }
+
+        }
+
+        document.addEventListener("keydown", function(event) {
+
+            if (event.key === "Escape") {
+                fecharFoto()
+            }
+
+        })
+
+    </script>
+
+</body>
+</html>

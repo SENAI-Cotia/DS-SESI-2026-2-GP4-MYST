@@ -1,0 +1,378 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #74312f;
+}
+
+
+.cabecalho {
+    width: 100%;
+    height: 68px;
+    background-color: #ffebc9;
+    display: flex;
+    align-items: center;
+    padding-left: 15px;
+    position: relative;
+    z-index: 20;
+}
+
+.cabecalho img {
+    width: 65px;
+    height: 55px;
+    object-fit: contain;
+}
+
+
+.menu {
+    position: fixed;
+    top: 68px;
+    left: 0;
+    width: 115px;
+    height: calc(100vh - 68px);
+    background-color: #74312f;
+    padding-top: 15px;
+    z-index: 10;
+}
+
+.menu nav {
+    display: flex;
+    flex-direction: column;
+}
+
+.menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 13px 8px;
+}
+
+.menu a:hover {
+    background-color: #91423e;
+}
+
+.menu a.ativo {
+    font-weight: bold;
+}
+
+
+main {
+    margin-left: 115px;
+    width: calc(100% - 115px);
+    min-height: 100vh;
+    background-color: #74312f;
+    padding-bottom: 35px;
+}
+
+
+.foto-capa {
+    width: 100%;
+    height: 420px;
+    background-image: url("../imagens/ariana-capa.jpg");
+    background-size: cover;
+    background-position: center 35%;
+    background-repeat: no-repeat;
+}
+
+
+.perfil {
+    min-height: 135px;
+    display: flex;
+    align-items: center;
+    padding: 0 25px;
+    position: relative;
+    gap: 18px;
+}
+
+
+.foto-perfil {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: none;
+    margin-top: -65px;
+    position: relative;
+    z-index: 2;
+    cursor: pointer;
+}
+
+
+.informacoes {
+    color: white;
+    padding-top: 5px;
+}
+
+.nome-verificado {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.nome-verificado h1 {
+    font-size: 27px;
+}
+
+.verificado {
+    background-color: #00c853;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 3px 6px;
+    font-size: 17px;
+}
+
+.usuario {
+    font-size: 13px;
+    margin-top: 3px;
+}
+
+.biografia {
+    font-size: 12px;
+    line-height: 17px;
+    margin-top: 7px;
+}
+
+.area {
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+.seguir {
+    position: absolute;
+    right: 25px;
+    top: 35px;
+    background-color: #ffebc9;
+    border: none;
+    border-radius: 25px;
+    padding: 11px 28px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.seguir:hover {
+    background-color: #f5d9a9;
+}
+
+
+.secao-publicacoes {
+    padding: 15px 6% 30px;
+}
+
+.secao-publicacoes h2 {
+    text-align: center;
+    color: white;
+    font-size: 19px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.linha {
+    width: 100%;
+    height: 1px;
+    background-color: #4b1e1c;
+    margin-bottom: 20px;
+}
+
+
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.post {
+    width: 31%;
+    max-width: 400px;
+    position: relative;
+}
+
+.post img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.post img:hover {
+    transform: scale(1.03);
+}
+
+.post span {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    color: white;
+    font-size: 12px;
+    text-shadow: 1px 1px 3px black;
+    pointer-events: none;
+}
+
+
+.eventos {
+    background-color: #ffebc9;
+    margin: 5px 6% 15px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.eventos h2 {
+    font-size: 19px;
+    font-weight: normal;
+    padding: 15px;
+    border-bottom: 1px solid #bba58b;
+}
+
+.detalhes-evento {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px;
+}
+
+.data {
+    background-color: #ffe0aa;
+    border-radius: 10px;
+    width: 75px;
+    height: 75px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.data span:first-child {
+    font-size: 27px;
+}
+
+.data span:last-child {
+    font-size: 18px;
+}
+
+.informacoes-evento h3 {
+    font-size: 19px;
+    font-weight: normal;
+    margin-bottom: 7px;
+}
+
+.informacoes-evento p {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+
+.visualizador {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.90);
+    z-index: 999;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    cursor: pointer;
+}
+
+.visualizador img {
+    max-width: 85%;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 10px;
+    cursor: default;
+}
+
+.fechar {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 45px;
+    cursor: pointer;
+}
+
+
+@media (max-width: 850px) {
+
+    .foto-capa {
+        height: 300px;
+    }
+
+    .post {
+        width: 45%;
+    }
+
+    .post img {
+        height: 200px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .menu {
+        width: 90px;
+    }
+
+    .menu a {
+        font-size: 12px;
+        padding: 12px 5px;
+    }
+
+    main {
+        margin-left: 90px;
+        width: calc(100% - 90px);
+    }
+
+    .foto-capa {
+        height: 230px;
+    }
+
+    .perfil {
+        padding: 10px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .foto-perfil {
+        width: 95px;
+        height: 95px;
+        margin-top: -45px;
+    }
+
+    .nome-verificado h1 {
+        font-size: 20px;
+    }
+
+    .seguir {
+        position: static;
+        margin-left: auto;
+        padding: 9px 15px;
+    }
+
+    .galeria {
+        gap: 15px;
+    }
+
+    .post {
+        width: 100%;
+    }
+
+    .visualizador img {
+        max-width: 100%;
+        max-height: 80vh;
+    }
+}
