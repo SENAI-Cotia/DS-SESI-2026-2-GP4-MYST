@@ -1,0 +1,105 @@
+
+body {
+    background-color: #B23A48;
+    font-family: "Playfair Display", serif;
+    margin: 0;
+    border: 5px solid black;
+    box-sizing: border-box;
+}
+
+
+.topo {
+    background-color: #FBE7C6;
+    color: #6E2C2C;
+    padding: 10px 25px;
+    display: flex;
+    align-items: center;
+    height: 102px;
+    box-sizing: border-box;
+}
+
+.topo img {
+    width: 130px;
+}
+
+.topo h1 {
+    font-size: 40px;
+    font-weight: normal;
+    margin: 0;
+    text-align: center;
+    flex: 1;
+}
+
+.menu {
+    background-color: #6E2C2C;
+    padding: 20px 5px;
+    display: flex;
+    flex-direction: column;
+    width: 240px;
+    gap: 15px;
+    position: fixed;
+    top: 100px;
+    left: 0;
+    bottom: 0;
+    box-sizing: border-box;
+    z-index: 9;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 5px;
+    padding: 5px;
+    font-size: 30px;
+}
+
+.menu a:hover {
+    color: #FBE7C6;
+}
+
+.menu .ativo {
+    font-weight: bold;
+}
+
+
+.estrelas {
+    background-color: #B23A48;
+    margin: 0 75px;
+    padding: 32px 30px 45px;
+    box-sizing: border-box;
+}
+
+.lista-estrelas {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    column-gap: 25px;
+    row-gap: 35px;
+    justify-items: center;
+}
+
+.celebridade {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+}
+
+.celebridade img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+.celebridade h3 {
+    color: white;
+    font-size: 15px;
+    font-weight: normal;
+    text-align: center;
+    margin: 8px 0 0;
+    white-space: nowrap;
+}
+
+

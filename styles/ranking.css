@@ -51,26 +51,33 @@ body {
 
 
 .menu {
-    width: 118px;
-    background-color: #71302f;
+    background-color: #6E2C2C;
+    padding: 20px 5px;
     display: flex;
     flex-direction: column;
-    padding-top: 15px;
-    flex-shrink: 0;
+    width: 240px;
+    gap: 15px;
+    position: fixed;
+    top: 100px;
+    left: 0;
+    bottom: 0;
+    box-sizing: border-box;
+    z-index: 9;
 }
 
 .menu a {
     color: white;
     text-decoration: none;
-    padding: 12px 6px;
-    font-size: 16px;
+    margin: 5px;
+    padding: 5px;
+    font-size: 30px;
 }
 
 .menu a:hover {
-    background-color: #8a393b;
+    color: #FBE7C6;
 }
 
-.menu .selecionado {
+.menu .ativo {
     font-weight: bold;
 }
 
