@@ -1,9 +1,551 @@
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
-h1 {
-    color: red;
-    
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffebc9;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    width: 100%;
+    height: 70px;
+    min-height: 70px;
+    background: #ffebc9;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+}
+
+.logo {
+    position: absolute;
+    left: 12px;
+    top: 5px;
+}
+
+.logo img {
+    width: 110px;
+    height: auto;
+    object-fit: contain;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 3.5vw, 48px);
+    font-weight: normal;
+    letter-spacing: 2px;
+    color: #080706;
+    text-align: center;
+}
+
+.content {
+    display: flex;
+    flex: 1;
+    min-height: calc(100vh - 70px);
+    width: 100%;
+}
+
+.sidebar {
+    width: clamp(180px, 14vw, 250px);
+    min-width: 180px;
+
+    background: #71302f;
+    padding-top: 15px;
+    flex-shrink: 0;
+}
+
+.sidebar a {
+    display: block;
+    text-decoration: none;
+    color: #fff8ec;
+
+    font-size: 19px;
+    padding: 17px 20px;
+
+    transition: 0.2s;
+}
+
+.sidebar a:hover {
+    background: #8c3b3b;
+}
+
+.main {
+    flex: 1;
+    min-width: 0;
+
+    background: #B23A48;
+    padding: 0 15px 25px;
+}
+
+.banner {
+    width: 100%;
+    min-height: 145px;
+
+    background: #b33e4b;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 20px 35px;
+    position: relative;
+    overflow: hidden;
+}
+
+.banner-text {
+    z-index: 2;
+}
+
+.banner-text h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(27px, 2.5vw, 34px);
+    color: #ffebc9;
+    margin-bottom: 15px;
+}
+
+.banner-text p {
+    color: #fff8ec;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.banner-image {
+    width: 220px;
+    height: 115px;
+
+    margin-right: 80px;
+    transform: rotate(-7deg);
+
+    z-index: 2;
+}
+
+.banner-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    border: 5px solid #ffebc9;
+
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+.star {
+    position: absolute;
+    color: #ffebc9;
+    font-size: 30px;
+}
+
+.star1 {
+    right: 35%;
+    top: 10px;
+}
+
+.star2 {
+    right: 38%;
+    bottom: 15px;
+}
+
+.star3 {
+    right: 10%;
+    top: 10px;
+    font-size: 42px;
+}
+
+/* INFORMAÇÕES DO EVENTO */
+
+.event-info {
+    width: 100%;
+    min-height: 78px;
+
+    border: 1px solid #d8b9a9;
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    margin: 7px 0 10px;
+    padding: 8px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    padding: 0 20px;
+    flex: 1;
+
+    border-right: 1px solid #d8b9a9;
+    color: #fff8ec;
+}
+
+.info-item:last-child {
+    border-right: none;
+}
+
+.info-icon {
+    width: 45px;
+    height: 45px;
+
+    border: 1px solid #d8b9a9;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 26px;
+    color: #ffebc9;
+    flex-shrink: 0;
+}
+
+.info-item span {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 3px;
+}
+
+.info-item strong {
+    display: block;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.event-content {
+    width: 100%;
+    min-height: calc(100vh - 300px);
+
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+
+    align-items: center;
+    gap: clamp(35px, 5vw, 80px);
+
+    padding: 30px 5%;
+}
+
+.event-photo-area {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.event-photo {
+    width: 100%;
+    max-width: 500px;
+    height: 360px;
+
+    background: #b33e4b;
+    border-radius: 10px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.event-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.photo-heart {
+    position: absolute;
+    top: 8px;
+    left: 12px;
+
+    color: #ffebc9;
+    font-size: 30px;
+}
+
+.ticket-decoration {
+    width: 80%;
+    max-width: 370px;
+    min-height: 60px;
+
+    border: 1px solid #d8b9a9;
+    border-radius: 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    margin-top: 25px;
+
+    color: #ffebc9;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.about-event {
+    width: 100%;
+    max-width: 700px;
+    color: #fff8ec;
+}
+
+.about-event h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 3vw, 42px);
+
+    color: #ffebc9;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-size: 18px;
+    line-height: 1.7;
+
+    max-width: 680px;
+    margin-bottom: 30px;
+}
+
+.features {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.feature span {
+    width: 40px;
+    height: 40px;
+
+    background: #570e17;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ffebc9;
+    font-size: 21px;
+    flex-shrink: 0;
+}
+
+.feature p {
+    font-size: 17px;
+}
+
+@media (max-width: 900px) {
+
+    .sidebar {
+        width: 160px;
+        min-width: 160px;
+    }
+
+    .main {
+        padding: 0 10px 20px;
+    }
+
+    .banner {
+        padding: 15px 20px;
+    }
+
+    .banner-image {
+        width: 150px;
+        height: 95px;
+        margin-right: 25px;
+    }
+
+    .event-content {
+        gap: 25px;
+        padding: 25px 3%;
+    }
+
+    .event-photo {
+        height: 280px;
+    }
+
+    .info-item {
+        padding: 0 7px;
+        gap: 7px;
+    }
+
+    .info-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 20px;
+    }
+
+    .info-item span,
+    .info-item strong {
+        font-size: 11px;
+    }
+
+    .about-event h2 {
+        font-size: 30px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+
+    .feature p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    header {
+        height: 65px;
+        min-height: 65px;
+    }
+
+    header h1 {
+        font-size: 20px;
+        letter-spacing: 1px;
+    }
+
+    .logo img {
+        width: 75px;
+    }
+
+    .content {
+        flex-direction: column;
+        min-height: calc(100vh - 65px);
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 100%;
+        padding: 5px;
+
+        display: flex;
+        overflow-x: auto;
+    }
+
+    .sidebar a {
+        font-size: 12px;
+        padding: 12px 10px;
+        white-space: nowrap;
+    }
+
+    .main {
+        padding: 0 10px 20px;
+    }
+
+    .banner {
+        min-height: 120px;
+        padding: 12px;
+    }
+
+    .banner-text h2 {
+        font-size: 20px;
+    }
+
+    .banner-text p {
+        font-size: 11px;
+    }
+
+    .banner-image {
+        width: 100px;
+        height: 75px;
+        margin-right: 5px;
+    }
+
+    .star {
+        font-size: 20px;
+    }
+
+    .event-info {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 12px 5px;
+    }
+
+    .info-item {
+        flex: 1 1 45%;
+        border-right: none;
+        padding: 5px;
+    }
+
+    .info-icon {
+        width: 30px;
+        height: 30px;
+        font-size: 18px;
+    }
+
+    .info-item span,
+    .info-item strong {
+        font-size: 11px;
+    }
+
+    .event-content {
+        min-height: auto;
+
+        display: flex;
+        flex-direction: column;
+
+        padding: 30px 10px;
+        gap: 30px;
+    }
+
+    .event-photo {
+        max-width: 350px;
+        height: 250px;
+    }
+
+    .ticket-decoration {
+        min-height: 50px;
+        font-size: 17px;
+    }
+
+    .about-event {
+        width: 100%;
+    }
+
+    .about-event h2 {
+        font-size: 29px;
+    }
+
+    .description {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .features {
+        gap: 13px;
+    }
+
+    .feature {
+        gap: 12px;
+    }
+
+    .feature span {
+        width: 30px;
+        height: 30px;
+        font-size: 16px;
+    }
+
+    .feature p {
+        font-size: 13px;
+    }
 }

@@ -1,0 +1,499 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffebc9;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background: #ffebc9;
+    display: flex;
+    flex-direction: column;
+}
+
+/* CABEÇALHO */
+
+header {
+    width: 100%;
+    height: 70px;
+    min-height: 70px;
+    background: #ffebc9;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+}
+.logo {
+    position: absolute;
+    left: 8px;
+    top: 3px;
+}
+
+.logo img {
+    width: 110px;
+    height: auto;
+    object-fit: contain;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 4vw, 49px);
+    font-weight: normal;
+    letter-spacing: 2px;
+    color: #080706;
+}
+
+/* CONTEÚDO */
+
+.content {
+    display: flex;
+    flex: 1;
+    min-height: calc(100vh - 70px);
+    width: 100%;
+}
+
+/* MENU LATERAL */
+
+.sidebar {
+    width: clamp(180px, 14vw, 250px);
+    min-width: 180px;
+
+    background: #71302f;
+    padding-top: 15px;
+    flex-shrink: 0;
+}
+
+.sidebar a {
+    display: block;
+    text-decoration: none;
+    color: #fff8ec;
+    font-size: 18px;
+    padding: 15px 20px;
+    transition: 0.2s;
+}
+
+.sidebar a:hover {
+    background: #8c3b3b;
+}
+
+.sidebar .active {
+    font-weight: bold;
+}
+
+/* ÁREA PRINCIPAL */
+
+.main {
+    flex: 1;
+    min-width: 0;
+
+    background: #b33e4b;
+    padding: 20px clamp(20px, 3vw, 45px);
+
+    position: relative;
+}
+
+/* SINO */
+
+.bell {
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    padding-left: 15px;
+}
+
+.bell svg {
+    width: 48px;
+    height: 48px;
+
+    stroke: #ffebc9;
+    stroke-width: 1.5;
+    fill: none;
+}
+
+/* FILTROS E BOTÃO */
+
+.filter-area {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.mark-all {
+    background: #ffebc9;
+    border: none;
+    border-radius: 18px;
+
+    padding: 9px 14px;
+
+    color: #71302f;
+    font-size: 11px;
+    font-weight: bold;
+
+    white-space: nowrap;
+    cursor: pointer;
+
+    align-self: flex-end;
+    margin-bottom: 7px;
+
+    transition: 0.2s;
+}
+
+.mark-all:hover {
+    background: #f2c9b7;
+}
+
+.filters {
+    height: 44px;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+
+    border: 1px solid #f6d7ca;
+    border-radius: 18px;
+
+    overflow: hidden;
+}
+
+.filter {
+    height: 100%;
+    padding: 0 14px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+
+    white-space: nowrap;
+
+    border-right: 1px solid rgba(255,255,255,0.5);
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.filter:first-child {
+    width: 10%;
+    min-width: 75px;
+}
+
+.filter:nth-child(2) {
+    flex: 1.3;
+}
+
+.filter:nth-child(3) {
+    flex: 0.9;
+}
+
+.filter:nth-child(4) {
+    flex: 1.1;
+}
+
+.filter:last-child {
+    border-right: none;
+    flex: 0.9;
+}
+
+.filter.selected {
+    background: #ffebc9;
+    color: #71302f;
+}
+
+.filter:hover {
+    background: #ffebc9;
+    color: #71302f;
+}
+
+/* CARDS DE NOTIFICAÇÃO */
+
+.notifications {
+    display: flex;
+    flex-direction: column;
+
+    gap: 14px;
+    width: 100%;
+
+    padding: 0 0 10px 15px;
+}
+
+.notification {
+    width: 100%;
+    min-height: clamp(75px, 7vw, 95px);
+
+    border-radius: 20px;
+    background: #ffebc9;
+
+    display: flex;
+    align-items: center;
+
+    padding: 12px clamp(15px, 2vw, 30px);
+
+    position: relative;
+    color: #1e1715;
+}
+
+/* FOTOS E ÍCONES */
+
+.avatar {
+    width: clamp(45px, 3.5vw, 58px);
+    height: clamp(45px, 3.5vw, 58px);
+
+    border-radius: 50%;
+    background: #ddd9d3;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+    margin-right: 13px;
+    overflow: hidden;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.avatar .heart {
+    font-size: 32px;
+    color: #71302f;
+}
+
+.avatar .ticket {
+    font-size: 30px;
+    color: #a94c4c;
+}
+
+/* TEXTOS */
+
+.info {
+    flex: 1;
+    font-family: Georgia, serif;
+    font-size: clamp(12px, 1vw, 15px);
+}
+
+.info strong {
+    font-weight: bold;
+}
+
+.info p {
+    margin-top: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+}
+
+/* BOLINHA DE NOTIFICAÇÃO */
+
+.dot {
+    width: 9px;
+    height: 9px;
+
+    border-radius: 50%;
+    background: #71302f;
+
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+/* BOTÕES DOS CARDS */
+
+.action {
+    width: 35px;
+    height: 35px;
+
+    background: #f2c9b7;
+    border: none;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #71302f;
+    font-size: 19px;
+
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.action:hover {
+    background: #e6aa99;
+}
+
+.follow-icon {
+    font-size: 19px;
+}
+
+/* EVENTOS */
+
+.event-name {
+    color: #984849;
+}
+
+.event-button {
+    background: #71302f;
+    color: white;
+
+    border: none;
+    border-radius: 15px;
+
+    padding: 8px 16px;
+    font-size: 11px;
+
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.event-button:hover {
+    background: #923d3d;
+}
+
+/* TELAS MENORES */
+
+@media (max-width: 900px) {
+
+    .sidebar {
+        width: 180px;
+        min-width: 180px;
+    }
+
+    .main {
+        padding: 20px;
+    }
+
+    .filter {
+        padding: 0 8px;
+        font-size: 10px;
+    }
+
+    .notification {
+        padding: 10px 14px;
+    }
+
+    .info {
+        font-size: 12px;
+    }
+}
+
+/* CELULAR */
+
+@media (max-width: 650px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    header {
+        height: 65px;
+        min-height: 65px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    .content {
+        min-height: calc(100vh - 65px);
+    }
+
+    .sidebar {
+        width: 110px;
+        min-width: 110px;
+    }
+
+    .sidebar a {
+        font-size: 12px;
+        padding: 13px 8px;
+    }
+
+    .main {
+        padding: 15px 10px;
+    }
+
+    .bell {
+        height: 50px;
+    }
+
+    .filters {
+        overflow-x: auto;
+    }
+
+    .filter {
+        flex: none !important;
+        min-width: 90px;
+        font-size: 10px;
+    }
+
+    .mark-all {
+        font-size: 9px;
+    }
+
+    .notifications {
+        padding: 0;
+        gap: 10px;
+    }
+
+    .notification {
+        min-height: 65px;
+        padding: 8px;
+        border-radius: 14px;
+    }
+
+    .avatar {
+        width: 38px;
+        height: 38px;
+        margin-right: 8px;
+    }
+
+    .info {
+        font-size: 10px;
+    }
+
+    .info p {
+        font-size: 8px;
+    }
+
+    .action {
+        width: 27px;
+        height: 27px;
+        font-size: 15px;
+    }
+
+    .dot {
+        width: 6px;
+        height: 6px;
+        margin-right: 7px;
+    }
+
+    .event-button {
+        font-size: 8px;
+        padding: 5px 7px;
+    }
+}
