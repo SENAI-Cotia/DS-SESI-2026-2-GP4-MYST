@@ -5,7 +5,6 @@ body {
     margin: 0;
 }
 
-/* TOPO */
 
 .topo {
     background-color: #FBE7C6;
@@ -21,6 +20,7 @@ body {
     box-sizing: border-box;
     z-index: 10;
 }
+
 
 .topo img {
     width: 130px;

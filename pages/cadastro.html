@@ -3,6 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MYST - Criar conta</title>
     <link rel="stylesheet" href="../styles/cadastro.css">
 </head>
@@ -11,16 +12,16 @@
 
     <div class="cadastro">
 
-        <img src="../imagens/logo.png" class="logo">
+        <img src="../imagens/logo.png" class="logo" alt="Logo MYST">
 
         <div class="formulario">
 
             <div class="abas">
-                <a href="../pages/login.html">Entrar</a>
-                <a class="ativo" href="../pages/cadastro.html">Criar conta</a>
+                <a href="login.html">Entrar</a>
+                <a class="ativo" href="cadastro.html">Criar conta</a>
             </div>
 
-            <form>
+            <form action="pagamento_credito.html" method="get">
 
                 <input type="text" placeholder="Nome de usuário" required>
 
@@ -34,32 +35,38 @@
 
                 <select required>
                     <option value="">Selecione um plano</option>
-                    <option>Golden - R$ 40.000</option>
-                    <option>Silver - R$ 10.00</option>
+                    <option value="golden">Golden - R$ 40.000</option>
+                    <option value="silver">Silver - R$ 10.000</option>
                 </select>
 
                 <h3>Forma de pagamento</h3>
 
                 <select required>
                     <option value="">Selecione a forma de pagamento</option>
-                    <option>Pix</option>
-                    <option>Cartão de crédito</option>
-                    <option>Boleto bancário</option>
+                    <option value="pix">Pix</option>
+                    <option value="cartao">Cartão de crédito</option>
+                    <option value="boleto">Boleto bancário</option>
                 </select>
 
-                <button type="submit">Criar conta</button>
-
-                <div class="divisao">
-                    <span>ou</span>
-                </div>
-
-                <button type="button" class="google">
-                    Continuar com o Google
+                <button type="submit">
+                    &nbsp; continuar
                 </button>
 
-                <p>Já tem uma conta? <a href="../pages/login.html">Entrar</a></p>
 
             </form>
+
+
+            <div class="divisao">
+                <span>ou</span>
+            </div>
+
+            <button type="button" class="google">
+                Continuar com o Google
+            </button>
+
+    
+
+
 
         </div>
 

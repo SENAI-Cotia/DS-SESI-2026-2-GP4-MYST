@@ -1,0 +1,257 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f8e9c9;
+    font-family: "Playfair Display", serif;
+    color: #71302f;
+}
+
+.pagina {
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* LOGO */
+
+.logo {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.logo img {
+    width: 200px;
+}
+
+/* ETAPAS */
+
+.etapas {
+    width: 100%;
+    max-width: 850px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.etapa {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.etapa span {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #71302f;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+}
+
+.etapa p {
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.linha {
+    height: 2px;
+    background-color: #71302f;
+    flex: 1;
+    margin: 0 10px 25px;
+}
+
+/* PAINEL */
+
+.painel {
+    width: 100%;
+    max-width: 650px;
+    border: 1px solid #d1b99b;
+    border-radius: 8px;
+    padding: 40px 45px;
+    text-align: center;
+}
+
+/* ÍCONE DE SUCESSO */
+
+.sucesso {
+    width: 75px;
+    height: 75px;
+    background-color: #71302f;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 38px;
+    margin: 0 auto 25px;
+}
+
+/* TÍTULO */
+
+.painel h1 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.descricao {
+    color: #51433b;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* RESUMO */
+
+.resumo {
+    border: 1px solid #d6b99a;
+    border-radius: 7px;
+    padding: 25px;
+    text-align: left;
+}
+
+.resumo h2 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin-bottom: 25px;
+}
+
+.informacao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.informacao p {
+    color: #716057;
+    font-size: 13px;
+}
+
+.informacao strong {
+    font-size: 14px;
+}
+
+.status {
+    color: #39734a;
+}
+
+.divisao {
+    border-bottom: 1px solid #d6b99a;
+    margin: 25px 0;
+}
+
+.total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.total p {
+    font-size: 14px;
+}
+
+.total h2 {
+    font-size: 23px;
+    margin: 0;
+}
+
+/* MENSAGEM */
+
+.mensagem {
+    color: #51433b;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 30px 0;
+}
+
+/* BOTÃO */
+
+.botao {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    background-color: #71302f;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #592322;
+}
+
+/* RODAPÉ */
+
+.rodape {
+    margin-top: 35px;
+    font-size: 12px;
+    color: #8e5b4b;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .pagina {
+        padding: 25px 15px;
+    }
+
+    .logo img {
+        width: 160px;
+    }
+
+    .etapa span {
+        width: 30px;
+        height: 30px;
+        font-size: 13px;
+    }
+
+    .etapa p {
+        font-size: 9px;
+    }
+
+    .linha {
+        margin-left: 4px;
+        margin-right: 4px;
+    }
+
+    .painel {
+        padding: 25px 18px;
+    }
+
+    .painel h1 {
+        font-size: 24px;
+    }
+
+    .resumo {
+        padding: 18px 12px;
+    }
+
+    .informacao p,
+    .informacao strong {
+        font-size: 11px;
+    }
+
+    .total h2 {
+        font-size: 18px;
+    }
+}
