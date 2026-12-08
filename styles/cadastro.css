@@ -65,6 +65,12 @@ select {
     outline: none;
 }
 
+label{
+    display: block;
+    margin-bottom: 5px;
+    color: #542322;
+}
+
 h3 {
     text-align: left;
     color: #71302f;

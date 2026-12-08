@@ -1,6 +1,5 @@
 
 * {
-    margin-top: auto;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -8,16 +7,16 @@
 
 body {
     background-color: #222020;
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
+    font-family: "Playfair Display", serif;
     width: 100%;
     min-height: 100vh;
 }
 
+/* TOPO */
+
 .topo {
     width: 100%;
-    height: 85px;
+    height: 100px;
     background-color: #f8e9c9;
     display: flex;
     align-items: center;
@@ -27,28 +26,35 @@ body {
 }
 
 .logo {
-    width: 100px;
+    width: 130px;
     height: auto;
     position: absolute;
     left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
 }
 
 .topo h1 {
-    display: block;
-    font-family: Georgia, serif;
-    font-size: 30px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    font-size: 40px;
     font-weight: normal;
-    letter-spacing: 2px;
-    color: #321b1b;
+    color: #6E2C2C;
 }
+
+/* LAYOUT */
 
 .layout {
     display: flex;
     width: 100%;
     min-height: calc(100vh - 85px);
+    padding-left: 240px;
     margin: 0;
 }
 
+/* MENU */
 
 .menu {
     background-color: #6E2C2C;
@@ -81,16 +87,18 @@ body {
     font-weight: bold;
 }
 
-
+/* CONTEÚDO */
 
 .conteudo {
     background-color: #b13e4b;
     flex: 1;
+    min-width: 0;
     padding: 25px 5%;
     display: flex;
     flex-direction: column;
 }
 
+/* BOTÕES */
 
 .botoes {
     background-color: #f8e9c9;
@@ -118,11 +126,11 @@ body {
     background-color: #542322;
 }
 
-
+/* RANKINGS */
 
 .rankings {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 18px 35px;
 }
 
@@ -131,6 +139,7 @@ body {
     border-radius: 6px;
     padding: 10px 14px;
     min-height: 190px;
+    min-width: 0;
 }
 
 .card h2 {
@@ -139,7 +148,7 @@ body {
     color: #171313;
 }
 
-
+/* ARTISTAS */
 
 .artista {
     display: flex;
@@ -157,6 +166,7 @@ body {
     font-weight: bold;
     font-size: 15px;
     width: 20px;
+    flex-shrink: 0;
 }
 
 .artista img {
@@ -165,6 +175,7 @@ body {
     object-fit: cover;
     border-radius: 50%;
     border: 2px solid #71302f;
+    flex-shrink: 0;
 }
 
 .artista h3 {
@@ -178,7 +189,7 @@ body {
     margin-top: 4px;
 }
 
-
+/* RODAPÉ */
 
 footer {
     background-color: #f8e9c9;
@@ -188,8 +199,10 @@ footer {
     margin-top: auto;
     font-weight: bold;
     font-size: 15px;
+    margin-top: 25px;
 }
 
+/* RESPONSIVIDADE */
 
 @media (max-width: 700px) {
 
@@ -208,6 +221,10 @@ footer {
 
     .menu a {
         font-size: 12px;
+    }
+
+    .layout {
+        padding-left: 95px;
     }
 
     .conteudo {
