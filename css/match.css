@@ -1,0 +1,523 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #242424;
+    font-family: "DM Sans", Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+.site {
+    width: 100%;
+    max-width: 1180px;
+    background: #ffedc9;
+    overflow: hidden;
+}
+
+.topo {
+    height: 90px;
+    background: #ffedc9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.topo h1 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 64px;
+    font-weight: 400;
+    letter-spacing: 5px;
+}
+
+.logo {
+    position: absolute;
+    left: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #792a32;
+}
+
+.logo span {
+    font-size: 20px;
+}
+
+.logo h2 {
+    font-family: Georgia, serif;
+    font-size: 31px;
+}
+
+.logo small {
+    font-size: 6px;
+    letter-spacing: 1px;
+}
+
+.layout {
+    display: flex;
+    min-height: 520px;
+}
+
+.sidebar {
+    width: 156px;
+    flex-shrink: 0;
+    background: #702c2e;
+    padding: 30px 10px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: #fff8f0;
+    font-size: 21px;
+    white-space: nowrap;
+}
+
+.sidebar a:hover {
+    opacity: 0.7;
+}
+
+.sidebar .active {
+    font-weight: 800;
+}
+
+.conteudo {
+    flex: 1;
+    background: #b33e4c;
+    padding: 12px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.perfil-area {
+    display: flex;
+    flex-direction: column;
+}
+
+.titulo-secao {
+    text-align: center;
+    color: #ffedc9;
+    font-size: 21px;
+    margin-bottom: 5px;
+}
+
+.perfil-card {
+    background: #ffedc9;
+    border-radius: 15px;
+    padding: 6px 15px 15px;
+    text-align: center;
+    flex: 1;
+    box-shadow: 0 3px 5px rgba(0,0,0,0.15);
+}
+
+.foto-principal {
+    width: 65%;
+    height: 188px;
+    margin: 0 auto;
+    position: relative;
+    border: 3px solid #712c80;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.foto-principal img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.porcentagem-principal {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: #df4286;
+    color: white;
+    padding: 7px 10px;
+    border-radius: 0 0 0 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+.porcentagem-principal strong {
+    font-size: 22px;
+}
+
+.porcentagem-principal small {
+    font-size: 10px;
+}
+
+.perfil-card h2 {
+    color: #ad3d4c;
+    font-size: 22px;
+    margin-top: 5px;
+}
+
+.descricao {
+    color: #bd7770;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.interesses {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.interesses span {
+    background: #ad3949;
+    color: #180d12;
+    padding: 8px 12px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.subtitulo {
+    color: #bd7770;
+    font-size: 13px;
+    margin: 22px 0 10px;
+}
+
+.compatibilidades {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.compatibilidade {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.circulo {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: conic-gradient(
+        #d63a91 0%,
+        #a849b9 90%,
+        #ddd 90%,
+        #ddd 100%
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.circulo::before {
+    content: "";
+    position: absolute;
+    width: 48px;
+    height: 48px;
+    background: #ffedc9;
+    border-radius: 50%;
+}
+
+.circulo span {
+    position: relative;
+    font-weight: 800;
+    color: #4b3b4b;
+    font-size: 17px;
+}
+
+.compatibilidade small {
+    background: #49304f;
+    color: white;
+    border-radius: 15px;
+    padding: 3px 8px;
+    font-size: 9px;
+}
+
+.coluna-direita {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding-top: 30px;
+}
+
+.sugestoes {
+    background: #ffedc9;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.sugestoes h2 {
+    color: #ad3d4c;
+    font-size: 21px;
+    margin-bottom: 5px;
+}
+
+.celebridades {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.celebridade {
+    text-align: center;
+    flex: 1;
+}
+
+.foto-celebridade {
+    width: 85px;
+    height: 85px;
+    margin: 0 auto 7px;
+    position: relative;
+}
+
+.foto-celebridade img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.foto-celebridade span {
+    position: absolute;
+    top: 0;
+    right: -5px;
+    background: #ad3d4c;
+    color: white;
+    font-size: 13px;
+    font-weight: 800;
+    border-radius: 15px;
+    padding: 3px 7px;
+}
+
+.celebridade h3 {
+    color: #ad3d4c;
+    font-size: 11px;
+    margin-bottom: 3px;
+}
+
+.celebridade a {
+    display: inline-block;
+    text-decoration: none;
+    background: #ad3d4c;
+    color: white;
+    font-size: 10px;
+    border-radius: 15px;
+    padding: 3px 10px;
+}
+
+.noticia {
+    background: #ffedc9;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.noticia-titulo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    color: #ad3d4c;
+}
+
+.noticia-titulo span {
+    font-size: 25px;
+    color: #1b1110;
+}
+
+.noticia-titulo h2 {
+    font-size: 17px;
+    flex: 1;
+}
+
+.noticia-titulo a {
+    text-decoration: none;
+    color: #ad3d4c;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.noticia-conteudo {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.noticia-conteudo img {
+    width: 48%;
+    height: 112px;
+    object-fit: cover;
+    border-radius: 13px;
+}
+
+.texto-noticia {
+    flex: 1;
+}
+
+.texto-noticia h3 {
+    color: #493a3a;
+    font-size: 15px;
+    line-height: 1.2;
+    margin-bottom: 5px;
+}
+
+.texto-noticia p {
+    color: #493a3a;
+    font-size: 10px;
+    margin-bottom: 6px;
+}
+
+.texto-noticia small {
+    font-size: 9px;
+    color: #493a3a;
+}
+
+.banner {
+    background: #d88b91;
+    border-radius: 15px;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 3px 5px rgba(0,0,0,0.12);
+}
+
+.banner h2 {
+    color: #493a3a;
+    font-size: 19px;
+}
+
+.banner p {
+    color: white;
+    font-size: 10px;
+    max-width: 230px;
+}
+
+.banner a {
+    background: #ad3d4c;
+    color: #321b1b;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 12px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.banner a:hover {
+    background: #702c2e;
+    color: white;
+}
+
+
+footer {
+    height: 62px;
+    background: #ffedc9;
+}
+
+@media (max-width: 850px) {
+
+    .sidebar {
+        width: 125px;
+    }
+
+    .sidebar a {
+        font-size: 15px;
+    }
+
+    .conteudo {
+        gap: 12px;
+    }
+
+    .foto-principal {
+        width: 80%;
+    }
+
+    .foto-celebridade {
+        width: 65px;
+        height: 65px;
+    }
+
+    .compatibilidades {
+        gap: 10px;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 0;
+    }
+
+    .topo h1 {
+        font-size: 42px;
+    }
+
+    .layout {
+        display: block;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .sidebar a {
+        font-size: 13px;
+    }
+
+    .conteudo {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .perfil-card {
+        padding: 15px;
+    }
+
+    .foto-principal {
+        width: 65%;
+        height: 220px;
+    }
+
+    .coluna-direita {
+        padding-top: 0;
+    }
+
+    .foto-celebridade {
+        width: 80px;
+        height: 80px;
+    }
+
+    .noticia-conteudo img {
+        width: 45%;
+    }
+
+    footer {
+        height: 35px;
+    }
+
+}
+
