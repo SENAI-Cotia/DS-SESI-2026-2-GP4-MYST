@@ -1,4 +1,3 @@
-
 body {
     background-color: #B23A48;
     font-family: "Playfair Display", serif;
@@ -172,6 +171,12 @@ body {
     width: 50%;
 }
 
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #542322;
+    font-size: 30px;
+}
 
 .salvar {
     background-color: #6E2C2C;
@@ -190,6 +195,22 @@ body {
     background-color: #552323;
 }
 
+
+.politica {
+    color:#542322;
+    text-decoration: none;
+    font-size: 25px;
+    margin-top: 20px;
+    background-color: #FBE7C6;
+    max-width: 350px;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+.politica:hover {
+    text-decoration: underline;
+    color:#B23A48;
+}
 
 .rodape {
     background-color: #FBE7C6;

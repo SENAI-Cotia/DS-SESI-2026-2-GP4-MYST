@@ -73,7 +73,7 @@ header h1 {
 }
 
 .menu a:hover {
-    background-color: #9b4441;
+    color: #FBE7C6;
 }
 
 .menu .ativo {
@@ -92,12 +92,12 @@ main {
 }
 
 .pesquisa input {
-    width: 300px;
+    width: 400px;
     height: 38px;
     border: none;
     border-radius: 12px;
     padding: 10px 15px;
-    font-size: 14px;
+    font-size: 20px;
     outline: none;
 }
 
@@ -137,18 +137,18 @@ main {
 }
 
 .usuario h3 {
-    font-size: 14px;
+    font-size: 25px;
     font-weight: normal;
 }
 
 .usuario span {
-    font-size: 11px;
+    font-size: 15px;
     display: block;
     margin-top: 3px;
 }
 
 .publicacao p {
-    font-size: 12px;
+    font-size: 20px;
     line-height: 17px;
     margin-bottom: 12px;
     color: #292020;

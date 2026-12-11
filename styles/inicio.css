@@ -1,10 +1,26 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Playfair Display", serif;
+}
+
+:root {
+    --creme: #FBE7C6;
+    --vinho: #6E2C2C;
+    --rosa: #B23A48;
+    --texto: #281b19;
+}
 
 body {
     background-color: #B23A48;
     font-family: "Playfair Display", serif;
     margin: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
 }
 
+/* TOPO */
 
 .topo {
     background-color: #FBE7C6;
@@ -21,7 +37,6 @@ body {
     z-index: 10;
 }
 
-
 .topo img {
     width: 130px;
 }
@@ -35,7 +50,6 @@ body {
     font-weight: normal;
 }
 
-/* MENU */
 
 .menu {
     background-color: #6E2C2C;
@@ -68,12 +82,12 @@ body {
     font-weight: bold;
 }
 
+
 /* CONTEÚDO */
 
 .conteudo {
-    margin-left: 150px;
+    margin-left: 240px;
     padding-top: 100px;
-
     display: flex;
     flex-direction: column;
     align-items: stretch;
@@ -162,7 +176,6 @@ body {
     margin: 0 0 0 45px;
     padding: 15px 50px;
     box-sizing: border-box;
-
     width: calc(100% - 45px);
     display: block;
     flex-shrink: 0;
@@ -229,7 +242,17 @@ body {
     text-align: center;
     border-radius: 20px;
     padding: 5px;
-    margin:5px;
+    margin: 5px;
+}
+
+.mapa {
+    background-color: #FBE7C6;
+    margin: 0 0 0 45px;
+    padding: 15px 50px;
+    box-sizing: border-box;
+    width: calc(100% - 45px);
+    display: block;
+    flex-shrink: 0;
 }
 
 /* TÍTULOS DAS SEÇÕES */
@@ -260,6 +283,7 @@ body {
     font-size: 19px;
     white-space: nowrap;
 }
+
 /* EVENTOS */
 
 .eventos {
@@ -267,7 +291,6 @@ body {
     padding: 15px;
     margin: 95px 0 0 45px;
     box-sizing: border-box;
-
     width: calc(100% - 45px);
     display: block;
     flex-shrink: 0;
@@ -293,7 +316,6 @@ body {
     box-shadow: 3px 4px 5px #999;
     margin: 0 0 0 45px;
     flex-shrink: 1;
-
 }
 
 .card-evento img {
@@ -340,7 +362,6 @@ body {
     padding: 15px;
     margin: 95px 0 0 45px;
     box-sizing: border-box;
-
     width: calc(100% - 45px);
     display: block;
     flex-shrink: 0;
@@ -497,4 +518,92 @@ body {
     font-size: 19px;
     font-style: italic;
     margin: 0 0 0 45px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .topo {
+        height: 75px;
+    }
+
+    .topo h1 {
+        font-size: 25px;
+    }
+
+    .topo img {
+        width: 100px;
+    }
+
+    .layout {
+        display: flex;
+        flex-direction: column;
+        padding-top: 75px;
+        min-height: 100vh;
+    }
+
+    .menu {
+        position: relative;
+        top: 0;
+        left: 0;
+        bottom: auto;
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+
+    .menu nav {
+        flex-direction: row;
+        overflow-x: auto;
+        gap: 20px;
+    }
+
+    .menu a {
+        white-space: nowrap;
+        font-size: 14px;
+    }
+
+    .conteudo {
+        margin-left: 0;
+        padding-top: 0;
+    }
+
+    .banner {
+        height: 250px;
+    }
+
+    .explorar,
+    .eventos,
+    .novidades,
+    .rodape {
+        width: calc(100% - 20px);
+        margin-left: 20px;
+    }
+
+    .cards,
+    .cards-eventos,
+    .conteudo-novidades {
+        flex-wrap: wrap;
+        margin-left: 0;
+    }
+
+    .card,
+    .card-evento {
+        width: 100%;
+        max-width: 100%;
+        margin-left: 0;
+    }
+
+    .noticia-principal {
+        flex-direction: column;
+    }
+
+    .lista-noticias {
+        width: 100%;
+    }
+
+    .rodape {
+        flex-wrap: wrap;
+    }
 }

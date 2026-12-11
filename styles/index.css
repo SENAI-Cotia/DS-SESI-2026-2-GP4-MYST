@@ -102,4 +102,15 @@ body {
     white-space: nowrap;
 }
 
+footer {
+    background-color: #FBE7C6;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+}
 
+footer a {
+    color: #6E2C2C;
+    text-decoration: none;
+    font-size: 30px;
+}

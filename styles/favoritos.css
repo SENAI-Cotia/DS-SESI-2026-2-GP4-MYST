@@ -1,27 +1,26 @@
-
 * {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
 body {
     background-color: #B23A48;
-    font-family: "Playfair Display", serif;
-    margin: 0;
+    font-family: "Playfair Display", Georgia, serif;
 }
 
 
 .topo {
     background-color: #FBE7C6;
     color: #6E2C2C;
+    height: 100px;
     padding: 10px 20px;
     display: flex;
     align-items: center;
-    height: 100px;
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
-    box-sizing: border-box;
     z-index: 10;
 }
 
@@ -50,10 +49,8 @@ body {
     top: 100px;
     left: 0;
     bottom: 0;
-    box-sizing: border-box;
     z-index: 9;
 }
-
 
 .menu a {
     color: white;
@@ -71,30 +68,20 @@ body {
     font-weight: bold;
 }
 
+
+.conteudo {
+    margin-left: 240px;
+    padding: 125px 30px 35px;
+    color: #FBE7C6;
+}
+
+
 .titulo-secao {
     display: flex;
     align-items: center;
     gap: 15px;
     margin-bottom: 5px;
     font-size: 25px;
-}
-
-
-.conteudo {
-    margin-left: 240px;
-    padding: 115px 25px 35px;
-    color: #FBE7C6;
-}
-
-
-.rodape {
-    background-color: #FBE7C6;
-    color: #6E2C2C;
-    margin-left: 240px;
-    padding: 15px 30px;
-    display: flex;
-    align-items: center;
-    gap: 15px;
 }
 
 
@@ -109,6 +96,7 @@ body {
     align-items: center;
     gap: 45px;
     padding: 0 10px;
+    overflow-x: auto;
 }
 
 .celebridade {
@@ -117,7 +105,7 @@ body {
     flex-direction: column;
     align-items: center;
     flex-shrink: 0;
-    margin: 40px;
+    margin: 30px 0;
 }
 
 .celebridade img {
@@ -129,12 +117,13 @@ body {
 
 .celebridade h3 {
     width: 130px;
-    font-size: 30px;
+    font-size: 25px;
     font-weight: normal;
-    margin: 3px 0;
+    margin: 5px 0;
     text-align: center;
     white-space: nowrap;
 }
+
 .celebridade a {
     display: block;
     color: #FBE7C6;
@@ -142,8 +131,13 @@ body {
     border-radius: 20px;
     text-decoration: none;
     font-size: 20px;
-    padding: 5px;
+    padding: 5px 12px;
     text-align: center;
+}
+
+.celebridade a:hover {
+    background-color: #FBE7C6;
+    color: #6E2C2C;
 }
 
 .mais-celebridades {
@@ -155,6 +149,7 @@ body {
     text-decoration: none;
     font-family: "Poppins", sans-serif;
     font-size: 12px;
+    flex-shrink: 0;
 }
 
 .mais-celebridades span {
@@ -168,7 +163,7 @@ body {
 .divisoria {
     border: none;
     border-top: 1px solid #FBE7C6;
-    margin: 15px 0;
+    margin: 20px 0;
 }
 
 
@@ -180,8 +175,9 @@ body {
 .cards-eventos {
     display: flex;
     align-items: flex-start;
-    gap: 110px;
-    padding: 0 10px;
+    gap: 45px;
+    padding: 10px;
+    overflow-x: auto;
 }
 
 .card-evento {
@@ -196,12 +192,11 @@ body {
     object-fit: cover;
     border-radius: 10px;
     display: block;
-    margin: 0;
 }
 
 .card-evento h3 {
     font-size: 25px;
-    font-weight: normal ;
+    font-weight: normal;
     margin: 5px 0;
     white-space: nowrap;
 }
@@ -209,7 +204,7 @@ body {
 .card-evento small {
     display: block;
     font-family: "Poppins", sans-serif;
-    font-size: 18px;
+    font-size: 16px;
     margin-top: 3px;
     white-space: nowrap;
 }
@@ -227,7 +222,11 @@ body {
     margin: 12px 0 0 auto;
     width: 150px;
     height: 90px;
+    flex-shrink: 0;
+}
 
+.ver-todos:hover {
+    background-color: white;
 }
 
 .ver-todos span {
@@ -243,7 +242,8 @@ body {
 .cards-publicacoes {
     display: flex;
     gap: 20px;
-    padding: 0 10px;
+    padding: 10px;
+    overflow-x: auto;
 }
 
 .card-publicacao {
@@ -299,19 +299,77 @@ body {
 
 
 @media (max-width: 900px) {
+
+    .menu {
+        width: 180px;
+    }
+
+    .menu a {
+        font-size: 21px;
+    }
+
+    .conteudo {
+        margin-left: 180px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .rodape {
+        margin-left: 180px;
+    }
+
     .lista-celebridades,
     .cards-eventos,
     .cards-publicacoes {
-        gap: 15px;
-        flex-wrap: wrap;
+        gap: 20px;
     }
 
     .mais-celebridades {
         padding: 10px 20px;
     }
+}
+
+@media (max-width: 700px) {
+
+    .topo {
+        height: 75px;
+    }
+
+    .topo img {
+        width: 70px;
+    }
+
+    .topo h1 {
+        font-size: 22px;
+    }
+
+    .menu {
+        width: 100px;
+        top: 75px;
+        padding: 15px 3px;
+    }
+
+    .menu a {
+        font-size: 14px;
+        margin: 3px;
+    }
 
     .conteudo {
-        padding-left: 15px;
-        padding-right: 15px;
+        margin-left: 100px;
+        padding: 95px 15px 25px;
+    }
+
+    .rodape {
+        margin-left: 100px;
+        padding: 12px;
+        flex-wrap: wrap;
+    }
+
+    .titulo-secao {
+        font-size: 20px;
+    }
+
+    .celebridade {
+        margin: 20px 0;
     }
 }

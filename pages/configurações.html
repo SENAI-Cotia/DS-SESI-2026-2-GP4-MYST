@@ -24,7 +24,7 @@
         <a href="notificacoes.html">Notificações</a>
         <a class="ativo" href="configurações.html">Configurações</a>
         <a href="ranking.html">Ranking</a>
-         <br><br><br><br><br><br><br><br><br><br><br><br>
+        <br><br><br><br><br><br><br><br><br><br><br><br>
         <a class="ativo" href="login.html">Sair</a>
     </nav>
 
@@ -33,7 +33,7 @@
         <!-- FOTO DE PERFIL -->
         <section class="foto-perfil">
             <div class="imagem-perfil">
-                <img src="../imagens/isa.jpeg" alt="Foto de perfil">
+                <img src="../imagens/sem-foto.jpg" alt="Foto de perfil">
             </div>
 
             <div class="info-foto">
@@ -48,20 +48,29 @@
         <section class="formulario">
 
             <form>
-                
-                <input type="text" placeholder="Nome completo">
 
-                <input type="email" placeholder="E-mail">
+                <label for="nome">Nome completo:</label>
+                <input type="text" placeholder="Seu nome ">
 
-                <input type="text" placeholder="Cidade/Estado">
+                <label for="email">Email:</label>
+                <input type="email" placeholder="Seu e-mail">
 
-                <input type="text" placeholder="Nome de usuário">
+                <label for="endereço">Cidade/Estado:</label>
+                <input type="text" placeholder="Sua localização">
 
-                <input type="tel" placeholder="Telefone">
+                <label for="usuario">Nome de usuário:</label>
+                <input type="text" placeholder="Seu nome de usuário">
 
-                <input type="password" placeholder="Alterar senha" class="senha">
+                <label for="telefone">Telefone/celular:</label>
+                <input type="tel" placeholder="Seu número de telefone">
 
-                <input type="password" placeholder="Senha atual" class="senha">
+                <label for="senha">Senha atual:</label>
+                <input type="password" placeholder="Sua senha atual">
+
+                <label for="senha">Alterar senha:</label>
+                <input type="password" placeholder="Sua nova senha" >
+
+
 
                 <button type="submit" class="salvar">
                     Salvar alterações
@@ -69,6 +78,9 @@
             </form>
 
         </section>
+
+
+        <a href="pagina_politica_de_empresa.html" class="politica">Veja a política da nossa empresa</a>
 
     </main>
 

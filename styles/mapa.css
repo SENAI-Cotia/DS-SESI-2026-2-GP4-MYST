@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -10,26 +11,31 @@ body {
     min-height: 100vh;
 }
 
-
+/* TOPO */
 
 .topo {
-    height: 75px;
+    height: 100px;
+    width: 100%;
     background-color: #f8e9c9;
     display: flex;
     align-items: center;
     justify-content: center;
-    position: relative;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
 }
 
 .logo {
-    width: 85px;
+    width: 130px;
+    height: auto;
     position: absolute;
     left: 15px;
 }
 
 .topo h1 {
     font-family: Georgia, serif;
-    font-size: 23px;
+    font-size: 40px;
     font-weight: normal;
     color: #542322;
 }
@@ -43,27 +49,38 @@ body {
     background-color: #fff5df;
 }
 
-
+/* ESTRUTURA */
 
 .estrutura {
     display: flex;
-    min-height: calc(100vh - 75px);
+    min-height: 100vh;
+    padding-top: 100px;
 }
 
+/* MENU */
+
 .menu {
-    width: 135px;
+    width: 240px;
+    min-height: calc(100vh - 100px);
     background-color: #71302f;
     display: flex;
     flex-direction: column;
-    padding-top: 10px;
+    padding: 20px 5px;
+    gap: 15px;
     flex-shrink: 0;
+    position: fixed;
+    top: 100px;
+    left: 0;
+    bottom: 0;
+    z-index: 9;
 }
 
 .menu a {
     color: white;
     text-decoration: none;
-    padding: 12px 8px;
-    font-size: 13px;
+    padding: 5px;
+    margin: 5px;
+    font-size: 30px;
 }
 
 .menu a:hover,
@@ -71,15 +88,17 @@ body {
     font-weight: bold;
 }
 
-
+/* CONTEÚDO */
 
 .conteudo {
     background-color: #b13e4b;
     flex: 1;
-    padding: 18px 25px;
+    min-width: 0;
+    margin-left: 240px;
+    padding: 25px;
 }
 
-
+/* FILTROS */
 
 .filtros {
     background-color: #f8e9c9;
@@ -103,14 +122,16 @@ body {
     font-size: 12px;
 }
 
-
+/* ÁREA PRINCIPAL */
 
 .area {
     display: grid;
     grid-template-columns: 1.5fr 0.8fr;
     gap: 12px;
-    height: 440px;
+    min-height: 440px;
 }
+
+/* MAPA */
 
 .mapa {
     background-color: #eee5d8;
@@ -118,9 +139,9 @@ body {
     border-radius: 6px;
     position: relative;
     overflow: hidden;
+    min-width: 0;
+    min-height: 440px;
 }
-
-
 
 .mapa-conteudo {
     position: absolute;
@@ -133,7 +154,6 @@ body {
     position: absolute;
     width: 100%;
     height: 100%;
-
     background-color: #eee5d8;
 
     background-image:
@@ -145,7 +165,7 @@ body {
     background-size: 130px 120px;
 }
 
-
+/* PARQUES */
 
 .parque {
     position: absolute;
@@ -174,7 +194,7 @@ body {
     left: 30%;
 }
 
-
+/* ÁGUA */
 
 .agua {
     position: absolute;
@@ -187,12 +207,11 @@ body {
     border-radius: 50%;
 }
 
-
-
 .aproximado .mapa-conteudo {
     transform: scale(1.4);
 }
 
+/* ARTISTAS */
 
 .artista {
     position: absolute;
@@ -230,6 +249,7 @@ body {
     left: 65%;
 }
 
+/* PINS */
 
 .pin {
     position: absolute;
@@ -275,7 +295,7 @@ body {
     left: 65%;
 }
 
-
+/* ZOOM */
 
 .zoom {
     position: absolute;
@@ -298,6 +318,8 @@ body {
     font-weight: bold;
 }
 
+/* CIDADE */
+
 .cidade {
     position: absolute;
     bottom: 10px;
@@ -309,12 +331,13 @@ body {
     font-size: 11px;
 }
 
-
+/* EVENTOS */
 
 .eventos {
     background-color: #f8e9c9;
     border-radius: 6px;
     padding: 12px;
+    min-width: 0;
 }
 
 .eventos h2 {
@@ -347,20 +370,39 @@ body {
     color: #654b42;
 }
 
-
+/* RESPONSIVIDADE */
 
 @media (max-width: 750px) {
 
+    .topo {
+        height: 75px;
+    }
+
     .topo h1 {
-        font-size: 15px;
+        font-size: 20px;
+    }
+
+    .logo {
+        width: 100px;
+    }
+
+    .estrutura {
+        padding-top: 75px;
     }
 
     .menu {
         width: 100px;
+        top: 75px;
+        min-height: calc(100vh - 75px);
     }
 
     .menu a {
-        font-size: 11px;
+        font-size: 13px;
+    }
+
+    .conteudo {
+        margin-left: 100px;
+        padding: 18px 15px;
     }
 
     .area {
@@ -370,6 +412,7 @@ body {
 
     .mapa {
         height: 400px;
+        min-height: 400px;
     }
 
     .eventos {

@@ -1,32 +1,42 @@
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
     background-color: #B23A48;
     font-family: "Playfair Display", serif;
-    margin: 0;
 }
 
+/* TOPO */
 
-.topo {
+.cabecalho {
     background-color: #FBE7C6;
     color: #6E2C2C;
     padding: 10px 20px;
     display: flex;
     align-items: center;
+    justify-content: center;
     height: 100px;
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
-    box-sizing: border-box;
-    z-index: 10;
+    z-index: 1000;
 }
 
-
-.topo img {
-    width: 130px;
+.cabecalho img {
+    width: 85px;
+    height: 85px;
+    max-width: 85px;
+    object-fit: contain;
+    position: absolute;
+    left: 15px;
 }
 
-.topo h1 {
+.cabecalho h1 {
     position: absolute;
     left: 50%;
     transform: translateX(-50%);
@@ -34,6 +44,8 @@ body {
     font-size: 40px;
     font-weight: normal;
 }
+
+/* MENU */
 
 .menu {
     background-color: #6E2C2C;
@@ -46,7 +58,6 @@ body {
     top: 100px;
     left: 0;
     bottom: 0;
-    box-sizing: border-box;
     z-index: 9;
 }
 
@@ -66,16 +77,18 @@ body {
     font-weight: bold;
 }
 
-
+/* CONTEÚDO PRINCIPAL */
 
 main {
-    margin-left: 115px;
-    width: calc(100% - 115px);
-    min-height: 100vh;
+    margin-left: 240px;
+    margin-top: 100px;
+    width: calc(100% - 240px);
+    min-height: calc(100vh - 100px);
     background-color: #74312f;
     padding-bottom: 35px;
 }
 
+/* FOTO DE CAPA */
 
 .foto-capa {
     width: 100%;
@@ -86,6 +99,7 @@ main {
     background-repeat: no-repeat;
 }
 
+/* PERFIL */
 
 .perfil {
     min-height: 135px;
@@ -95,7 +109,6 @@ main {
     position: relative;
     gap: 18px;
 }
-
 
 .foto-perfil {
     width: 140px;
@@ -109,7 +122,6 @@ main {
     cursor: pointer;
 }
 
-
 .informacoes {
     color: white;
     padding-top: 5px;
@@ -122,7 +134,7 @@ main {
 }
 
 .nome-verificado h1 {
-    font-size: 27px;
+    font-size: 37px;
 }
 
 .verificado {
@@ -131,26 +143,27 @@ main {
     font-weight: bold;
     border-radius: 6px;
     padding: 3px 6px;
-    font-size: 17px;
+    font-size: 27px;
 }
 
 .usuario {
-    font-size: 13px;
+    font-size: 23px;
     margin-top: 3px;
 }
 
 .biografia {
-    font-size: 12px;
-    line-height: 17px;
+    font-size: 22px;
+    line-height: 27px;
     margin-top: 7px;
 }
 
 .area {
-    font-size: 13px;
+    font-size: 23px;
     font-weight: bold;
     margin-top: 10px;
 }
 
+/* BOTÃO SEGUIR */
 
 .seguir {
     position: absolute;
@@ -160,7 +173,7 @@ main {
     border: none;
     border-radius: 25px;
     padding: 11px 28px;
-    font-size: 13px;
+    font-size: 23px;
     cursor: pointer;
 }
 
@@ -168,6 +181,7 @@ main {
     background-color: #f5d9a9;
 }
 
+/* PUBLICAÇÕES */
 
 .secao-publicacoes {
     padding: 15px 6% 30px;
@@ -176,7 +190,7 @@ main {
 .secao-publicacoes h2 {
     text-align: center;
     color: white;
-    font-size: 19px;
+    font-size: 29px;
     font-weight: normal;
     margin-bottom: 15px;
 }
@@ -188,6 +202,7 @@ main {
     margin-bottom: 20px;
 }
 
+/* GALERIA */
 
 .galeria {
     display: flex;
@@ -221,11 +236,12 @@ main {
     bottom: 10px;
     right: 10px;
     color: white;
-    font-size: 12px;
+    font-size: 22px;
     text-shadow: 1px 1px 3px black;
     pointer-events: none;
 }
 
+/* EVENTOS */
 
 .eventos {
     background-color: #ffebc9;
@@ -235,7 +251,7 @@ main {
 }
 
 .eventos h2 {
-    font-size: 19px;
+    font-size: 29px;
     font-weight: normal;
     padding: 15px;
     border-bottom: 1px solid #bba58b;
@@ -260,24 +276,25 @@ main {
 }
 
 .data span:first-child {
-    font-size: 27px;
+    font-size: 37px;
 }
 
 .data span:last-child {
-    font-size: 18px;
+    font-size: 28px;
 }
 
 .informacoes-evento h3 {
-    font-size: 19px;
+    font-size: 29px;
     font-weight: normal;
     margin-bottom: 7px;
 }
 
 .informacoes-evento p {
-    font-size: 13px;
+    font-size: 23px;
     margin-top: 5px;
 }
 
+/* VISUALIZADOR DE IMAGENS */
 
 .visualizador {
     display: none;
@@ -287,7 +304,7 @@ main {
     width: 100%;
     height: 100%;
     background-color: rgba(0, 0, 0, 0.90);
-    z-index: 999;
+    z-index: 9999;
     justify-content: center;
     align-items: center;
     padding: 30px;
@@ -311,6 +328,7 @@ main {
     cursor: pointer;
 }
 
+/* RESPONSIVIDADE */
 
 @media (max-width: 850px) {
 
@@ -329,8 +347,23 @@ main {
 
 @media (max-width: 600px) {
 
+    .cabecalho {
+        height: 75px;
+    }
+
+    .cabecalho h1 {
+        font-size: 22px;
+    }
+
+    .cabecalho img {
+        width: 60px;
+        height: 60px;
+        max-width: 60px;
+    }
+
     .menu {
         width: 90px;
+        top: 75px;
     }
 
     .menu a {
@@ -340,6 +373,7 @@ main {
 
     main {
         margin-left: 90px;
+        margin-top: 75px;
         width: calc(100% - 90px);
     }
 
@@ -360,13 +394,35 @@ main {
     }
 
     .nome-verificado h1 {
-        font-size: 20px;
+        font-size: 25px;
+    }
+
+    .verificado {
+        font-size: 17px;
+    }
+
+    .usuario {
+        font-size: 16px;
+    }
+
+    .biografia {
+        font-size: 15px;
+        line-height: 20px;
+    }
+
+    .area {
+        font-size: 16px;
     }
 
     .seguir {
         position: static;
         margin-left: auto;
         padding: 9px 15px;
+        font-size: 16px;
+    }
+
+    .secao-publicacoes h2 {
+        font-size: 20px;
     }
 
     .galeria {
@@ -375,6 +431,30 @@ main {
 
     .post {
         width: 100%;
+    }
+
+    .post span {
+        font-size: 15px;
+    }
+
+    .eventos h2 {
+        font-size: 20px;
+    }
+
+    .informacoes-evento h3 {
+        font-size: 19px;
+    }
+
+    .informacoes-evento p {
+        font-size: 15px;
+    }
+
+    .data span:first-child {
+        font-size: 27px;
+    }
+
+    .data span:last-child {
+        font-size: 18px;
     }
 
     .visualizador img {
