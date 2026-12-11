@@ -12,7 +12,6 @@ body {
     min-height: 100vh;
 }
 
-/* TOPO */
 
 .topo {
     width: 100%;
@@ -44,7 +43,6 @@ body {
     color: #6E2C2C;
 }
 
-/* LAYOUT */
 
 .layout {
     display: flex;
@@ -54,7 +52,7 @@ body {
     margin: 0;
 }
 
-/* MENU */
+
 
 .menu {
     background-color: #6E2C2C;
@@ -87,7 +85,6 @@ body {
     font-weight: bold;
 }
 
-/* CONTEÚDO */
 
 .conteudo {
     background-color: #b13e4b;
@@ -98,7 +95,7 @@ body {
     flex-direction: column;
 }
 
-/* BOTÕES */
+
 
 .botoes {
     background-color: #f8e9c9;
@@ -126,7 +123,6 @@ body {
     background-color: #542322;
 }
 
-/* RANKINGS */
 
 .rankings {
     display: grid;
@@ -148,7 +144,6 @@ body {
     color: #171313;
 }
 
-/* ARTISTAS */
 
 .artista {
     display: flex;
@@ -189,7 +184,7 @@ body {
     margin-top: 4px;
 }
 
-/* RODAPÉ */
+
 
 footer {
     background-color: #f8e9c9;
@@ -202,7 +197,6 @@ footer {
     margin-top: 25px;
 }
 
-/* RESPONSIVIDADE */
 
 @media (max-width: 700px) {
 
