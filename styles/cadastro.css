@@ -119,3 +119,19 @@ form p a {
     color: #71302f;
     font-weight: bold;
 }
+
+.interesses {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.interesses label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.interesses input {
+    width: auto;
+}

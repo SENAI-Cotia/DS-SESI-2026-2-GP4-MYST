@@ -1,0 +1,379 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Playfair Display", serif;
+}
+
+:root {
+    --creme: #FBE7C6;
+    --vinho: #6E2C2C;
+    --rosa: #B23A48;
+    --texto: #281b19;
+}
+
+body {
+    background-color: #B23A48;
+    font-family: "Playfair Display", serif;
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* TOPO */
+
+.topo {
+    background-color: #FBE7C6;
+    color: #6E2C2C;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    height: 100px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    z-index: 10;
+}
+
+.topo img {
+    width: 130px;
+}
+
+.topo h1 {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    font-size: 40px;
+    font-weight: normal;
+}
+
+/* MENU */
+
+.menu {
+    background-color: #6E2C2C;
+    padding: 20px 5px;
+    display: flex;
+    flex-direction: column;
+    width: 240px;
+    gap: 15px;
+    position: fixed;
+    top: 100px;
+    left: 0;
+    bottom: 0;
+    box-sizing: border-box;
+    z-index: 9;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 5px;
+    padding: 5px;
+    font-size: 30px;
+}
+
+.menu a:hover {
+    color: #FBE7C6;
+}
+
+.menu .ativo {
+    font-weight: bold;
+}
+
+/* CONTEÚDO */
+
+.conteudo {
+    margin-left: 240px;
+    padding: 125px 45px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    color: #6E2C2C;
+}
+
+/* INTRODUÇÃO */
+
+.introducao {
+    background-color: #FBE7C6;
+    padding: 25px 40px;
+    border-radius: 15px;
+}
+
+.introducao h2 {
+    font-size: 32px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.introducao p {
+    font-size: 20px;
+}
+
+/* NOTÍCIA DE DESTAQUE */
+
+.noticia-destaque {
+    background-color: #FBE7C6;
+    display: flex;
+    align-items: stretch;
+    min-height: 300px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.imagem-destaque {
+    width: 40%;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.imagem-destaque img {
+    width: 100%;
+    height: 100%;
+    min-height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.texto-destaque {
+    padding: 25px 30px;
+    flex: 1;
+}
+
+.categoria {
+    background-color: #D99A9E;
+    color: #6E2C2C;
+    border-radius: 10px;
+    padding: 4px 12px;
+    font-size: 16px;
+    display: inline-block;
+}
+
+.texto-destaque h2 {
+    font-size: 30px;
+    font-weight: normal;
+    margin: 15px 0;
+}
+
+.texto-destaque p {
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+.texto-destaque a {
+    display: block;
+    text-align: right;
+    color: #6E2C2C;
+    text-decoration: none;
+    font-size: 19px;
+    margin-top: 20px;
+}
+
+/* SEÇÃO DE NOTÍCIAS */
+
+.secao-noticias {
+    background-color: #FBE7C6;
+    padding: 25px 35px;
+    border-radius: 15px;
+}
+
+.titulo-secao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #B23A48;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.titulo-secao h2 {
+    font-size: 28px;
+    font-weight: normal;
+}
+
+.titulo-secao a {
+    color: #6E2C2C;
+    text-decoration: none;
+    font-size: 19px;
+}
+
+.grade-noticias {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* CARDS DAS NOTÍCIAS */
+
+.noticia {
+    background-color: white;
+    border: 1px solid #999;
+    border-radius: 15px;
+    box-shadow: 3px 4px 5px #999;
+    padding: 20px 25px;
+    color: #6E2C2C;
+}
+
+.informacoes-noticia h3 {
+    font-size: 24px;
+    font-weight: normal;
+    margin: 10px 0;
+}
+
+.informacoes-noticia p:not(.categoria) {
+    font-size: 19px;
+    line-height: 1.4;
+}
+
+.informacoes-noticia a {
+    display: block;
+    color: #6E2C2C;
+    text-decoration: none;
+    text-align: right;
+    font-size: 19px;
+    margin-top: 10px;
+}
+
+/* MAIS NOTÍCIAS */
+
+.mais-noticias {
+    background-color: #FBE7C6;
+    padding: 25px 35px;
+    border-radius: 15px;
+}
+
+.mais-noticias h2 {
+    font-size: 28px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.mais-noticias p {
+    font-size: 19px;
+}
+
+.atalhos {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.atalhos a {
+    background-color: #6E1010;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-size: 18px;
+}
+
+.atalhos a:hover {
+    background-color: #6E2C2C;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .topo {
+        height: 75px;
+    }
+
+    .topo h1 {
+        font-size: 25px;
+    }
+
+    .topo img {
+        width: 100px;
+    }
+
+    .menu {
+        position: relative;
+        top: 75px;
+        left: 0;
+        bottom: auto;
+        width: 100%;
+        height: auto;
+        padding: 15px;
+        flex-direction: row;
+        overflow-x: auto;
+        gap: 20px;
+    }
+
+    .menu a {
+        white-space: nowrap;
+        font-size: 14px;
+    }
+
+    .conteudo {
+        margin-left: 0;
+        padding: 95px 15px 25px;
+        gap: 20px;
+    }
+
+    .introducao {
+        padding: 20px;
+    }
+
+    .introducao h2 {
+        font-size: 25px;
+    }
+
+    .introducao p {
+        font-size: 16px;
+    }
+
+    .noticia-destaque {
+        flex-direction: column;
+    }
+
+    .imagem-destaque {
+        width: 100%;
+    }
+
+    .imagem-destaque img {
+        height: 220px;
+        min-height: 220px;
+    }
+
+    .texto-destaque {
+        padding: 20px;
+    }
+
+    .texto-destaque h2 {
+        font-size: 23px;
+    }
+
+    .texto-destaque p {
+        font-size: 17px;
+    }
+
+    .secao-noticias,
+    .mais-noticias {
+        padding: 20px;
+    }
+
+    .titulo-secao h2 {
+        font-size: 23px;
+    }
+
+    .noticia {
+        padding: 15px;
+    }
+
+    .informacoes-noticia h3 {
+        font-size: 20px;
+    }
+
+    .informacoes-noticia p:not(.categoria) {
+        font-size: 16px;
+    }
+
+    .atalhos {
+        flex-direction: column;
+    }
+}

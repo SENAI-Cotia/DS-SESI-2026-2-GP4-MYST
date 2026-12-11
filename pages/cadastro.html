@@ -23,24 +23,80 @@
 
             <form action="pagamento_credito.html" method="get">
 
-                                <label for="email">Email:</label>
-<input type="text" placeholder="Nome de usuário" required>
+                <label for="usuario">Nome de usuário:</label>
+                <input type="text" id="usuario" name="usuario" placeholder="Nome de usuário" required>
 
                 <label for="nome">Nome completo:</label>
-                <input type="text" id="nome" placeholder="Seu nome completo" required>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
 
                 <label for="email">E-mail:</label>
-                <input type="email" id="email" placeholder="Seu e-mail" required>
+                <input type="email" id="email" name="email" placeholder="Seu e-mail" required>
 
                 <label for="senha">Senha:</label>
-                <input type="password" id="senha" placeholder="Sua senha" required>
+                <input type="password" id="senha" name="senha" placeholder="Sua senha" required>
 
                 <label for="confirmar-senha">Confirmar senha:</label>
-                <input type="password" id="confirmar-senha" placeholder="Confirmar senha" required>
+                <input type="password" id="confirmar-senha" name="confirmar-senha" placeholder="Confirmar senha" required>
+
+                <h3>Quais são seus interesses?</h3>
+
+                <div class="interesses">
+
+                    <label>
+                        <input type="checkbox" name="interesses" value="cinema">
+                        Cinema
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interesses" value="musica">
+                        Música
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interesses" value="moda">
+                        Moda
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interesses" value="fotografia">
+                        Fotografia
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interesses" value="viagens">
+                        Viagens
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interesses" value="esportes">
+                        Esportes
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interesses" value="tecnologia">
+                        Tecnologia
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interesses" value="gastronomia">
+                        Gastronomia
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interesses" value="arte">
+                        Arte
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interesses" value="literatura">
+                        Literatura
+                    </label>
+
+                </div>
 
                 <h3>Escolha seu plano</h3>
 
-                <select required>
+                <select name="plano" required>
                     <option value="">Selecione um plano</option>
                     <option value="golden">Golden - R$ 40.000</option>
                     <option value="silver">Silver - R$ 10.000</option>
@@ -48,7 +104,7 @@
 
                 <h3>Forma de pagamento</h3>
 
-                <select required>
+                <select name="pagamento" required>
                     <option value="">Selecione a forma de pagamento</option>
                     <option value="pix">Pix</option>
                     <option value="cartao">Cartão de crédito</option>
@@ -59,9 +115,7 @@
                     &nbsp; continuar
                 </button>
 
-
             </form>
-
 
             <div class="divisao">
                 <span>ou</span>
@@ -71,14 +125,9 @@
                 Continuar com o Google
             </button>
 
-    
-
-
-
         </div>
 
     </div>
 
 </body>
-
 </html>
